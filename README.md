@@ -56,9 +56,9 @@
 
 ### 🌐 Connect with Me
 
-<p align="center"> 
-  <a href="https://linkedin.com/in/seuperfil"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40"/> </a> 
-  <a href="https://wa.me/5534999999999"> <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40"/> </a> 
+<p align="center">   
+  <a href="https://www.linkedin.com/in/bruno-coelho-13009a207"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40"/> </a> 
+  <a href="https://wa.me/553491880240"> <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40"/> </a> 
 </p>
 
 ---
