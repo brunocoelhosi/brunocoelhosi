@@ -33,7 +33,7 @@ Lê e-mails em texto, `.txt` ou `.pdf`, classifica cada um como produtivo ou imp
 
 <sub>A demo usa hospedagem gratuita, então o primeiro acesso pode levar cerca de 1 minuto.</sub>
 
-### 🎓 [SIS Cursos](https://github.com/brunocoelhosi/School-Management) · [ver site](https://www.siscursos.com.br)
+### 🎓 [SIS Cursos](https://www.siscursos.com.br)
 Site e sistema de gestão para uma escola de cursos profissionalizantes.
 - Cadastro de alunos e controle de pagamentos, com recibos gerados em PDF
 - Site institucional com pré-matrícula
