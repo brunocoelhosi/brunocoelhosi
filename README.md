@@ -24,15 +24,6 @@ Microsserviço que centraliza os produtos de um marketplace, desenvolvido em equ
 
 `Python` `FastAPI` `MongoDB` `Redis` `Keycloak` `Docker` `Pytest`
 
-### 📧 [Email Classifier](https://github.com/brunocoelhosi/Email_Classifier-AutoU) · [ver demo](https://email-classifier-autou-pe6k.onrender.com/)
-Lê e-mails em texto, `.txt` ou `.pdf`, classifica cada um como produtivo ou improdutivo e sugere uma resposta.
-- Pré-processamento de texto com spaCy e classificação pela API da OpenAI, com saída em JSON
-- Testes automatizados com cobertura de código
-
-`Python` `Django` `Django Ninja` `OpenAI` `spaCy` `Docker` `Pytest`
-
-<sub>A demo usa hospedagem gratuita, então o primeiro acesso pode levar cerca de 1 minuto.</sub>
-
 ### 🎓 [SIS Cursos](https://www.siscursos.com.br)
 Site e sistema de gestão para uma escola de cursos profissionalizantes.
 - Cadastro de alunos e controle de pagamentos, com recibos gerados em PDF
@@ -44,6 +35,16 @@ Site e sistema de gestão para uma escola de cursos profissionalizantes.
 Landing page de uma psicóloga infantil, criada para atrair novos pacientes.
 
 `React` `TypeScript` `Tailwind CSS` `Vite`
+
+### 📧 [Email Classifier](https://github.com/brunocoelhosi/Email_Classifier-AutoU) · [ver demo](https://email-classifier-autou-pe6k.onrender.com/)
+Lê e-mails em texto, `.txt` ou `.pdf`, classifica cada um como produtivo ou improdutivo e sugere uma resposta.
+- Pré-processamento de texto com spaCy e classificação pela API da OpenAI, com saída em JSON
+- Testes automatizados com cobertura de código
+
+`Python` `Django` `Django Ninja` `OpenAI` `spaCy` `Docker` `Pytest`
+
+<sub>A demo usa hospedagem gratuita, então o primeiro acesso pode levar cerca de 1 minuto.</sub>
+
 
 ## Tecnologias
 
